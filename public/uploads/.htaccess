@@ -1,0 +1,6 @@
+# Security: Prevent direct execution of script files inside uploads directory (InfinityFree Shared Hosting)
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|php8|phps|phar|inc|cgi|pl|exe|sh)$">
+    Require all denied
+</FilesMatch>
+Options -ExecCGI -Indexes
+
